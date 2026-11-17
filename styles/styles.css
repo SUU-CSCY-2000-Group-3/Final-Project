@@ -1,8 +1,15 @@
 /* style rules for mobile device */
-
+.tabdesk {
+    display: none
+}
 /* Style rules for tablet devices */
 @media screen and (min-width:500px) {
-
+    .tabdesk {
+        display: block;
+    }
+    .mobile {
+        display: none;
+    }
 }
 
 /* Style rules for Desktop devices */
