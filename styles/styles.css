@@ -1,3 +1,37 @@
+/*CSS Reset*/
+body, header, nav, main, footer, img, h1, h3,ul {
+    margin: 0;
+    padding: 0;
+    border: 0;
+}
+/*color variables so I don't have to remember them*/
+:root {
+    --primary-background: #293D5E;
+    --primary-text: #E0F2FE;
+    --secondary-background:#57b7db;
+    --secondary-text: #293D5E;
+    --accent:#f69e0b;
+    --call-to-action-background:#ea580c;
+    --call-to-action-text:#FFF;
+}
+
+nav ul {
+    background-color: var(--primary-background);
+}
+nav ul li {
+    font-size: 1.5em;
+    display: block;
+    width: 100%;
+    text-align: center;
+    list-style: none;
+}
+
+nav li a {
+    display: block;
+    color: var(--primary-text);
+    text-decoration: none;
+}
+
 /* style rules for mobile device */
 .tabdesk {
     display: none
@@ -10,6 +44,13 @@
     .mobile {
         display: none;
     }
+    nav ul li {
+        width: auto;
+        font-size: 1.5em;
+        display: inline-block;
+        list-style: none;
+    }
+    
 }
 
 /* Style rules for Desktop devices */
