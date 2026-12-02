@@ -36,8 +36,8 @@ nav li a {
 .tabdesk {
     display: none
 }
-/* Style rules for tablet devices */
-@media screen and (min-width:500px) {
+/* Style rules for tablet devices uses the same size as the Bootstrap small breakpoint*/
+@media screen and (min-width:576px) {
     .tabdesk {
         display: block;
     }
@@ -53,7 +53,7 @@ nav li a {
     
 }
 
-/* Style rules for Desktop devices */
-@media screen and (min-width:1000px) {
+/* Style rules for Desktop devices (uses the same width as the Bootstrap large breakpoints*/
+@media screen and (min-width:1024sspx) {
     
 }
