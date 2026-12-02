@@ -15,6 +15,12 @@ body, header, nav, main, footer, img, h1, h3,ul {
     --call-to-action-text:#FFF;
 }
 
+nav {
+    display: none;
+}
+nav.nav-open {
+    display: block;
+}
 nav ul {
     background-color: var(--primary-background);
 }
@@ -26,10 +32,15 @@ nav ul li {
     list-style: none;
 }
 
+nav ul li:not(:first-child){
+    border-top: 1px solid var(--primary-text);
+}
+
 nav li a {
     display: block;
     color: var(--primary-text);
     text-decoration: none;
+    padding: 0.5em 0em;
 }
 
 /* style rules for mobile device */
@@ -44,13 +55,21 @@ nav li a {
     .mobile {
         display: none;
     }
+    nav{
+        display:block
+    }
     nav ul li {
         width: auto;
         font-size: 1.5em;
         display: inline-block;
         list-style: none;
+        padding: 0.2em;
     }
-    
+
+    nav ul li:not(:first-child){
+        border-top: 0;
+        border-left: 1px solid var(--primary-text);
+    }
 }
 
 /* Style rules for Desktop devices (uses the same width as the Bootstrap large breakpoints*/
