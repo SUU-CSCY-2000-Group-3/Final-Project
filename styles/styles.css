@@ -1,5 +1,5 @@
 /*CSS Reset*/
-body, header, nav, main, footer, img, h1, h3,ul {
+body, header, nav, main, footer, img, h1, h2, h3,ul, p {
     margin: 0;
     padding: 0;
     border: 0;
@@ -15,6 +15,9 @@ body, header, nav, main, footer, img, h1, h3,ul {
     --call-to-action-text:#FFF;
 }
 
+header {
+    border-bottom:0.2em solid var(--primary-background);
+}
 nav {
     display: none;
 }
@@ -41,6 +44,43 @@ nav li a {
     color: var(--primary-text);
     text-decoration: none;
     padding: 0.5em 0em;
+}
+
+h1, h2, p {
+    text-align: center;
+}
+
+.flexbox {
+    width: 100%;
+    display: inline-flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+main ul {
+    width: fit-content;
+    margin: 0 auto;
+    list-style: none;
+
+}
+
+main ul p {
+    font-weight: bold;
+    margin: 0
+}
+
+table {
+    width: fit-content;
+    border-collapse: collapse;
+}
+th, td{
+    padding: 1em;
+    border: 1px solid black;
+}
+
+input, select{
+    display: block;
 }
 
 /* style rules for mobile device */
@@ -72,7 +112,19 @@ nav li a {
     }
 }
 
+@media screen and (min-width:769px) {
+    .flexbox {
+        flex-direction: row;
+    }
+}
+
 /* Style rules for Desktop devices (uses the same width as the Bootstrap large breakpoints*/
 @media screen and (min-width:1024px) {
-    
+    section {
+        display: inline-block;
+
+    }
+    #adoption_form {
+    width: 33%;
+}
 }

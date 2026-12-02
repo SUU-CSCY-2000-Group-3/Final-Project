@@ -1,5 +1,6 @@
 <doctype HTML>
-<html lang="en">
+    <html lang="en">
+
     <head>
         <title>Events</title>
         <meta charset="utf-8">
@@ -7,6 +8,7 @@
         <link rel="stylesheet" href="styles/styles.css">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
     </head>
+
     <body>
         <header>
             <img width="150" alt="paws adoption Center logo" src="images/logo.png">
@@ -26,53 +28,61 @@
         </nav>
 
         <main>
-            <h1> Events</h1>
+            <h1>Events</h1>
+            <article class="flexbox">
+                <section id="invite" style="text-align: center;">
+                    <p>We have several events coming up please come and join us.</p>
+                    <img src="images/logo.png" width="300"></img>
+                </section>
 
-            <p>We have several events coming up please come and join us.</p>
-            <img></img>
-            <h2>Upcomming Events</h2>
+                <section id="events">
+                    <h2>Upcomming Events</h2>
+                    <table class="tabdesk">
+                        <thead>
+                            <tr>
+                                <th>Event Name</th>
+                                <th>Date</th>
+                                <th>Time</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <th>Winter Pet Photoshoot</th>
+                                <td> December 10th</td>
+                                <td> 9:00am - 2:00pm</td>
+                            </tr>
+                            <tr>
+                                <th>Holiday DOnation Drive</th>
+                                <td> December 27th</td>
+                                <td>12:00pm - 2:30pm</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                    <ul class="mobile">
+                        <li>
+                            <p class="event-name">Pet Photoshoot</p>
+                            <ul>
+                                <li> December 10th</li>
+                                <li> 9:00am - 2:00pm</li>
+                            </ul>
+                        </li>
 
-            <table class="tabdesk">
-                <thead>
-                    <tr>
-                        <th>Event Name</th>
-                        <th>Date</th>
-                        <th>Time</th>
-                    </tr>
-                </thead>
-                <tbody>
-                    <tr>
-                        <td>Winter Pet Photoshoot</td>
-                        <td> December 10th</td>
-                        <td> 9:00am - 2:00pm</td>
-                    </tr>
-                    <tr>
-                        <td>Holiday DOnation Drive</td>
-                        <td> December 27th</td>
-                        <td>12:00pm - 2:30pm</td>
-                    </tr>
-                </tbody>
-            </table>
-            <ul class="mobile">
-                <li> Winter Pet Photoshoot
-                    <ul>
-                        <li> December 10th</li>
-                        <li> 9:00am - 2:00pm</li>
+                        <li>
+                            <p class="event-name">Holiday Donation Drive</p>
+                            <ul>
+                                <li> December 27th</li>
+                                <li> 12:00pm - 2:30pm</li>
+                            </ul>
+                        </li>
                     </ul>
-                </li>
-                
-                <li> Holiday Donation Drive
-                    <ul>
-                        <li> December 27th</li>
-                        <li> 12:00pm - 2:30pm</li>
-                    </ul>
-                </li>
-            </ul>
+                </section>
         </main>
 
         <footer>
         </footer>
-        <script src="https://code.jquery.com/jquery-4.1.0.min.js" integrity="sha256-hjRvPkFLO1JGZFMXGrzdpG6TlsHDyjp4PQeqLWRcMzk=" crossorigin="anonymous"></script>
+        <script src="https://code.jquery.com/jquery-4.1.0.min.js"
+            integrity="sha256-hjRvPkFLO1JGZFMXGrzdpG6TlsHDyjp4PQeqLWRcMzk=" crossorigin="anonymous"></script>
         <script src="scripts/scripts.js"></script>
     </body>
-</html>
+
+    </html>
