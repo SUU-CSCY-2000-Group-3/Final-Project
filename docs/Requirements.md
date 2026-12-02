@@ -1,7 +1,7 @@
 # Site Requirements
 ## General
 - [ ] 6 different Pages
-- [ ] One page should have a form with two fieldsets and a total of 10 input fields and a submit button [Adoption Form](../adoption_form.html)
+- [x] One page should have a form with two fieldsets and a total of 10 input fields and a submit button [Adoption Form](../adoption_form.html)
 - [X] One page should have a table of some form [Events](../events.html)
 - [ ] One page should have a media element
 - [ ] All pages should incorporate JavaScript for interactivity as a hamburger menu
