@@ -35,6 +35,11 @@ body, header, nav, main, footer, img, h1, h2, h3,ul, p {
     --call-to-action-background:#ea580c;
     --call-to-action-text:#FFF;
 }
+#map {
+    border: 0;
+    width:100%;
+    aspect-ratio: 16 / 9;
+}
 
 header {
     display: flex;
@@ -114,7 +119,7 @@ input, select{
     display: block;
 }
 
-section {
+.flexitem {
     width: 70%;
 }
 #pet-gallery{
@@ -168,6 +173,14 @@ form {
 .tabdesk {
     display: none
 }
+.grid-base {
+    width: 90%;
+    display: grid;
+    grid-template-columns: auto;
+    justify-self: center;
+    justify-items: center;
+    align-items: center;
+}
 /* Style rules for tablet devices uses the same size as the Bootstrap small breakpoint*/
 @media screen and (min-width:576px) {
     .tabdesk {
@@ -203,14 +216,18 @@ form {
         flex-direction: row;
         align-items: flex-start;
     }
-    section{
+    .flexitem{
         width: 45%;
+    }
+
+    .grid-base{
+        grid-template-columns: auto auto;
     }
 }
 
 /* Style rules for Desktop devices (uses the same width as the Bootstrap large breakpoints*/
 @media screen and (min-width:1024px) {
-    section {
+    .flexitem {
         display: inline-block;
 
     }
