@@ -4,15 +4,16 @@
     <head>
         <title></title>
         <meta charset="utf-8">
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-MKn5NWVBEuQXJE7TSKSgPUmMiSCmVTfCsR+VSSeQpHnoyJQZZFn/kBn+Ht5jZDPQ" crossorigin="anonymous">
         <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.2/font/bootstrap-icons.min.css">
         <link rel="stylesheet" href="styles/styles.css">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
     </head>
 
     <body>
-        <header>
+        <header class="bg-secondary">
             <img width="150" alt="paws adoption Center logo" src="images/logo.png">
-            <button class="nav_expander btn" type="button" onclick="expand_nav()">
+            <button class="nav_expander btn mobile" type="button" onclick="expand_nav()">
                 <i class="bi bi-list"></i>
             </button>
         </header>
@@ -31,26 +32,26 @@
         <main>
             <h1 id="header">Adopt a pet</h1>
             <article class="flexbox">
-            <section>
+            <section class="bg-primary rounded">
             <p>Meet our wonderfull animals that are available to adoption.</p>
             <div id="pet-gallery">
                 <div class="Slides">
-                    <button class="last-img"><i class="bi bi-chevron-left"></i></button>
-                    <div class="slide" id="slide1"><img src=""><p></p></div>
-                    <div class="slide" id="slide2"><img src=""><p></p></div>
-                    <div class="slide" id="slide3"><img src=""><p></p></div>
-                    <div class="slide" id="slide4"><img src=""><p></p></div>
-                    <div class="slide" id="slide5"><img src=""><p></p></div>
-                    <button class="next-img"><i class="prev-icon bi bi-chevron-right"></i></button>
+                    <button class="btn" id="last-img"><i class="bi bi-chevron-left"></i></button>
+                    <figure class="slide active-slide">
+                        <img src="images/logo.png">
+                        <figcaption></figcaption>
+                    </figure>
+                    <button class="btn" id="next-img"><i class="prev-icon bi bi-chevron-right"></i></button>
                 </div>
             </div>
             </section>
-            <section id="adoption_form">
+            <section id="adoption_form" class="bg-secondary rounded">
+                <p class="rounded-top notice">Note: Adoption fees are $75.</p>
                 <form>
                     <fieldset>
                         <legend>Adoptee Selection:</legend>
-                        <label for="animal"> Animal you want to adopt</label>
-                        <select id="animal" name="animal" required>
+                        <label class="form-label" for="animal"> Animal you want to adopt</label>
+                        <select class="form-control" id="animal" name="animal" required>
                             <option value="">Choose a Pet</option>
                             <option value="Coco">Coco</option>
                             <option value="Rufus">Rufus</option>
@@ -61,28 +62,28 @@
                     </fieldset>
                     <fieldset>
                         <legend>Personal Info:</legend>
-                        <label for="fname">First Name</label>
-                        <input type="text" name="fname" required>
-                        <label for="lname">Last Name</label>
-                        <input type="text" name="lname" required>
-                        <label for="lname">Email Address</label>
-                        <input type="email" name="email" required>
-                        <label for="phone">Phone Number</label>
-                        <input type="tel" id="phone" name="phone" placeholder="123-456-7890" pattern="[0-9]{3}-[0-9]{3}-[0-9]{4}">
+                        <label class="form-label" for="fname">First Name</label>
+                        <input class="form-control" type="text" name="fname" required>
+                        <label class="form-label" for="lname">Last Name</label>
+                        <input class="form-control" type="text" name="lname" required>
+                        <label class="form-label" for="lname">Email Address</label>
+                        <input class="form-control" type="email" name="email" required>
+                        <label class="form-label" for="phone">Phone Number</label>
+                        <input class="form-control" type="tel" id="phone" name="phone" placeholder="123-456-7890" pattern="[0-9]{3}-[0-9]{3}-[0-9]{4}">
                     </fieldset>
                     <fieldset>
                         <legend>Address</legend>
-                        <label for="address-line1">Street Address *</label>
-                        <input type="text" id="address-line1" name="address_line1" autocomplete="address-line1"
+                        <label class="form-label" for="address-line1">Street Address *</label>
+                        <input class="form-control" type="text" id="address-line1" name="address_line1" autocomplete="address-line1"
                             required>
-                        <label for="address-line2">Apartment, suite, unit, etc. (optional)</label>
-                        <input type="text" id="address-line2" name="address_line2" autocomplete="address-line2">
+                        <label class="form-label" for="address-line2">Apartment, suite, unit, etc. (optional)</label>
+                        <input class="form-control" type="text" id="address-line2" name="address_line2" autocomplete="address-line2">
 
-                        <label for="city">City *</label>
-                        <input type="text" id="city" name="city" autocomplete="address-level2" required>
+                        <label class="form-label" for="city">City *</label>
+                        <input class="form-control" type="text" id="city" name="city" autocomplete="address-level2" required>
 
-                        <label for="state">State *</label>
-                        <select id="state" name="state" autocomplete="address-level1" required>
+                        <label class="form-label" for="state">State *</label>
+                        <select class="form-control" id="state" name="state" autocomplete="address-level1" required>
                             <option value="">-- Select State --</option>
                             <option value="AL">Alabama</option>
                             <option value="AK">Alaska</option>
@@ -137,8 +138,8 @@
                             <option value="WY">Wyoming</option>
                         </select>
 
-                        <label for="zip">ZIP Code *</label>
-                        <input type="text" id="zip" name="zip" autocomplete="postal-code" inputmode="numeric"
+                        <label class="form-label" for=" class="form-control"zip">ZIP Code *</label>
+                        <input class="form-control" type="text" id="zip" name="zip" autocomplete="postal-code" inputmode="numeric"
                             pattern="\d{5}(-\d{4})?" title="5-digit ZIP code or ZIP+4 (e.g., 12345 or 12345-6789)"
                             required>
 
@@ -151,6 +152,7 @@
 
         <footer>
         </footer>
+        <script type="module" src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-+PW0IDVGGwmpaBQvcXY+W0BcpHpITFB3dSfSoGvDdHtLbrLpSbpGcvtQRM/BJpz+" crossorigin="anonymous"></script>
         <script src="https://code.jquery.com/jquery-4.1.0.min.js" integrity="sha256-hjRvPkFLO1JGZFMXGrzdpG6TlsHDyjp4PQeqLWRcMzk=" crossorigin="anonymous"></script>
         <script src="scripts/scripts.js"></script>
     </body>

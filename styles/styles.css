@@ -4,21 +4,52 @@ body, header, nav, main, footer, img, h1, h2, h3,ul, p {
     padding: 0;
     border: 0;
 }
+
+/* overides on the Bootstrap classes*/
+
+.bg-primary {
+    background-color: var(--primary-background);
+    color: var(--primary-text);
+}
+.bg-secondary {
+    background-color: var(--secondary-background);
+    color: var(--secondary-text);
+}
+.form-label {
+    color: var(--secondary-text);
+}
+.form-control {
+    background-color: var(--form-input-bg);
+}
+.btn {
+    background-color: #061732;
+}
 /*color variables so I don't have to remember them*/
 :root {
     --primary-background: #293D5E;
     --primary-text: #E0F2FE;
-    --secondary-background:#57b7db;
-    --secondary-text: #293D5E;
+    --secondary-background:#345687;
+    --form-input-bg: #1a273c;
+    --secondary-text: #b3c8e8;
     --accent:#f69e0b;
     --call-to-action-background:#ea580c;
     --call-to-action-text:#FFF;
 }
 
 header {
+    display: flex;
+    justify-content:space-between;
+    width: 100%;
     border-bottom:0.2em solid var(--primary-background);
 }
+header .logo {
+    width: 10em;
+}
+header button.nav_expander {
+    margin-left: auto;
+}
 nav {
+    width: 100%;
     display: none;
 }
 nav.nav-open {
@@ -28,11 +59,12 @@ nav ul {
     background-color: var(--primary-background);
 }
 nav ul li {
-    font-size: 1.5em;
+    font-size: 1.3em;
     display: block;
     width: 100%;
     text-align: center;
     list-style: none;
+    padding: 0.24em 0;
 }
 
 nav ul li:not(:first-child){
@@ -43,7 +75,6 @@ nav li a {
     display: block;
     color: var(--primary-text);
     text-decoration: none;
-    padding: 0.5em 0em;
 }
 
 h1, h2, p {
@@ -83,6 +114,56 @@ input, select{
     display: block;
 }
 
+section {
+    width: 70%;
+}
+#pet-gallery{
+    text-align: center;
+    white-space: nowrap;
+    padding-bottom: 1em;
+}
+.slides{
+    display:flex;
+    width: 100%;
+    justify-content: space-between;
+}
+.slide{
+    flex: 1;
+    width: fit-content;
+    display: none;
+}
+.slide.active-slide {
+    flex: 1;          /* Fills all remaining space between buttons */
+    min-width: 0;     /* CRITICAL: Allows figure to shrink below image's natural width */
+    margin: 0;        /* Removes default browser figure margins */
+    display: inline-flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.slide.active-slide img {
+  display: block;
+  max-width: 100%;  /* Never exceeds the dynamic figure width */
+  max-height: 100%; /* Useful if container also has a fixed height */
+  height: auto;     /* Maintains aspect ratio */
+  object-fit: contain;
+}
+.slides button {
+    flex-shrink: 0;
+}
+
+form {
+    padding: 1em;
+}
+
+.notice {
+    border: 2px solid var(--call-to-action-background);
+    background-color: #f69e0b;
+    color: #642300;
+    text-align: center;
+    font-size: 1.4em;
+    font-weight: 600;
+}
 /* style rules for mobile device */
 .tabdesk {
     display: none
@@ -100,21 +181,26 @@ input, select{
     }
     nav ul li {
         width: auto;
-        font-size: 1.5em;
+        font-size: 1.3em;
         display: inline-block;
         list-style: none;
-        padding: 0.2em;
+        padding: 0.3em;
     }
-
     nav ul li:not(:first-child){
         border-top: 0;
         border-left: 1px solid var(--primary-text);
+    }
+    nav li a {
+        padding: 0;
     }
 }
 
 @media screen and (min-width:769px) {
     .flexbox {
         flex-direction: row;
+    }
+    section{
+        width: 45%;
     }
 }
 
@@ -124,7 +210,7 @@ input, select{
         display: inline-block;
 
     }
-    #adoption_form {
-    width: 33%;
-}
+    form div{
+        display: inline;
+    }
 }
