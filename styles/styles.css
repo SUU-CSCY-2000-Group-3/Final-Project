@@ -102,7 +102,7 @@ main ul p {
 }
 
 table {
-    width: fit-content;
+    width: 100%;
     border-collapse: collapse;
 }
 th, td{
@@ -173,6 +173,9 @@ form {
     .tabdesk {
         display: block;
     }
+    table.tabdesk {
+        display: table;
+    }
     .mobile {
         display: none;
     }
@@ -198,6 +201,7 @@ form {
 @media screen and (min-width:769px) {
     .flexbox {
         flex-direction: row;
+        align-items: flex-start;
     }
     section{
         width: 45%;
