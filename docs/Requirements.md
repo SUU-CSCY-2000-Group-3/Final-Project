@@ -24,7 +24,7 @@
 - [X] One page should have a table of some form. fufilled by: [Events](../events.html)
 - [ ] One page should have a media element. fufiled by: []()
 - [x] All pages should incorporate JavaScript for interactivity as a hamburger menu
-- [ ] WIP: One page should incorporate JavaScript for interactivity for hiding/showing contents fufiled by [Adoption Form](../adoption_form.html)(specifically the image carousel)
+- [X] One page should incorporate JavaScript for interactivity for hiding/showing contents fufiled by [Adoption Form](../adoption_form.html)(specifically the image carousel)
 - [ ] WIP: One page should utilize a grid layout fufilled by: [Homepage](../index.html)
 
 - [ ] A different layout/view for the following media types:
