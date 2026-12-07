@@ -18,7 +18,7 @@
     - [ ] Content
     - [ ] Styling
   - [ ] Choice of Animal
-    - [ ] Content
+    - [x] Content
     - [ ] Styling
 - [x] One page should have a form with two fieldsets and a total of 10 input fields and a submit button. fufilled by: [Adoption Form](../adoption_form.html)
 - [X] One page should have a table of some form. fufilled by: [Events](../events.html)
