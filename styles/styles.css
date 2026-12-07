@@ -149,7 +149,7 @@ input, select{
 .slide.active-slide img {
   display: block;
   max-width: 100%;  /* Never exceeds the dynamic figure width */
-  max-height: 100%; /* Useful if container also has a fixed height */
+  max-height: 24em;
   height: auto;     /* Maintains aspect ratio */
   object-fit: contain;
 }
