@@ -22,7 +22,7 @@
     - [ ] Styling
 - [x] One page should have a form with two fieldsets and a total of 10 input fields and a submit button. fufilled by: [Adoption Form](../adoption_form.html)
 - [X] One page should have a table of some form. fufilled by: [Events](../events.html)
-- [ ] One page should have a media element. fufiled by: []()
+- [X] One page should have a media element. fufiled by: [Homepage](../index.html)
 - [x] All pages should incorporate JavaScript for interactivity as a hamburger menu
 - [X] One page should incorporate JavaScript for interactivity for hiding/showing contents fufiled by [Adoption Form](../adoption_form.html)(specifically the image carousel)
 - [ ] WIP: One page should utilize a grid layout fufilled by: [Homepage](../index.html)

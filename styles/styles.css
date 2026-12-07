@@ -139,8 +139,8 @@ input, select{
 }
 .slide.active-slide {
     flex: 1;          /* Fills all remaining space between buttons */
-    min-width: 0;     /* CRITICAL: Allows figure to shrink below image's natural width */
-    margin: 0;        /* Removes default browser figure margins */
+    min-width: 0;
+    margin: 0;
     display: inline-flex;
     flex-direction: column;
     align-items: center;
@@ -155,6 +155,9 @@ input, select{
 }
 .slides button {
     flex-shrink: 0;
+}
+#about-us-video {
+    height:24em ;
 }
 
 form {
@@ -235,6 +238,13 @@ form {
     .grid-base{
         grid-template-columns: auto auto;
     }
+
+    #story{
+        grid-row: 1;
+    }
+    #about-us-video{
+        grid-column: 2;
+    }
 }
 
 /* Style rules for Desktop devices (uses the same width as the Bootstrap large breakpoints*/
@@ -245,5 +255,16 @@ form {
     }
     form div{
         display: inline;
+    }
+    .grid-base{
+        grid-template-columns: auto auto auto;
+    }
+
+    #mission {
+        grid-row: 1;
+        grid-column: 3;
+    }
+    #home-img{
+        grid-column: 2;
     }
 }
