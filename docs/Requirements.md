@@ -31,7 +31,7 @@
     - [x] Mobile devices
     - [x] Tablet devices
     - [x] Desktop devices
-    - [ ] Large Desktop devices. WIP
+    - [x] Large Desktop devices. WIP
     - [ ] Print
 - [x] A mobile and tablet specific navigation that utilizes the hamburger menu design
 - [X] A favicon for all pages

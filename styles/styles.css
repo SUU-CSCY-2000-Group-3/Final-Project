@@ -10,6 +10,7 @@ body, header, nav, main, footer, img, h1, h2, h3,ul, p {
 .bg-primary {
     background-color: var(--primary-background);
     color: var(--primary-text);
+    padding: 1em;
 }
 .bg-secondary {
     background-color: var(--secondary-background);
@@ -42,6 +43,10 @@ body, header, nav, main, footer, img, h1, h2, h3,ul, p {
 }
 
 /*General Styling*/
+
+.submit-button {
+    margin: 12px;
+}
 /*Header styling*/
 header {
     display: flex;
@@ -166,9 +171,26 @@ input, select{
     flex-shrink: 0;
 }
 
-/*homepage media page*/
+/*homepage*/
 #about-us-video {
     height:24em ;
+}
+img {
+    width: 20em;
+    max-width: 100%;
+}
+
+/*Pet Gallery page*/
+.pet-card img {
+  display: block;
+  width: 180px;      
+  max-width: 100%;
+  height: 180px;
+  margin: 1em auto 0; 
+  border-radius: 8px; 
+  object-fit: cover;
+  object-position: center;
+  background-color: #e5e7eb;
 }
 
 /* layout styling specifically for mobile device */
@@ -196,30 +218,10 @@ input, select{
 .flexitem {
     width: 70%;
 }
-
-/*Pet Gallery*/
-.pet-card img {
-  display: block;
-  width: 180px;      
-  max-width: 100%;
-  height: 180px;
-  margin: 1em auto 0; 
-  border-radius: 8px; 
-  object-fit: cover;
-  object-position: center;
-  background-color: #e5e7eb;
+.flexitem img {
+    display: block;
+    margin:auto;
 }
-/*Volunteer Page Styling*/
-#volunteer {
-    margin-right: 30%;
-    margin-left: 30%;
-    margin-top: 50px;
-}
-.submit-button {
-    margin: 12px;
-}
-
-
 /* Style rules for tablet devices uses the same size as the Bootstrap small breakpoint*/
 @media screen and (min-width:576px) {
     /*Layout styling for tablet devices*/
