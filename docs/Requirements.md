@@ -46,7 +46,7 @@
     - [ ] Use of em for units as much as possible
 - [ ] Non-default font families with at least 2 fallbacks
     - Use Google Fonts to find three fonts to utilize
-- [ ] Hover selectors for nav elements
+- [X] Hover selectors for nav elements
 ## Javascript
 - [x] A function for the hamburger menu animations
 - [X] A function to hide/show an element or elements
