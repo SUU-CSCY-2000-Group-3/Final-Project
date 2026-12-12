@@ -224,6 +224,7 @@ input, select{
     }
     table.tabdesk {
         display: table;
+        width: 100%;
     }
     .mobile {
         display: none;
