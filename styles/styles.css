@@ -205,6 +205,16 @@ input, select{
   object-position: center;
   background-color: #e5e7eb;
 }
+/*Volunteer Page Styling*/
+#volunteer {
+    margin-right: 30%;
+    margin-left: 30%;
+    margin-top: 50px;
+}
+.submit-button {
+    margin: 12px;
+}
+
 
 /* Style rules for tablet devices uses the same size as the Bootstrap small breakpoint*/
 @media screen and (min-width:576px) {
