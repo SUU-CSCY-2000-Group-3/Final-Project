@@ -318,6 +318,7 @@ main, body {
     }
     main {
         font-size: 12pt;
+        text-align: center;
     }
     h1 {
         margin-bottom: 1em;
