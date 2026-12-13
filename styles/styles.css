@@ -107,6 +107,53 @@ h1, h2, p {
     font-weight: 600;
 }
 
+/* Footer Styling */
+footer {
+  background-color: var(--primary-background);
+  color: var(--primary-text);
+  border-top: 0.25em solid var(--accent);
+  font-family: inherit;
+}
+
+footer p.fw-bold {
+  font-size: 1.15rem;
+  letter-spacing: 0.3px;
+}
+
+footer ul li {
+  color: var(--secondary-text);
+  font-size: 0.95rem;
+}
+
+footer a {
+  color: var(--primary-text);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  transition: color 0.2s ease, transform 0.2s ease;
+}
+
+footer a:hover {
+  color: var(--accent);
+}
+
+footer .social-links a {
+  display: inline-block;
+  text-decoration: none;
+  padding: 0.25rem 0.5rem;
+}
+
+footer .social-links a:hover {
+  color: var(--accent);
+  transform: translateY(-2px);
+}
+
+footer p.small {
+  color: var(--secondary-text);
+  border-top: 1px solid var(--secondary-background);
+  padding-top: 0.75rem;
+  margin-top: 0.5rem;
+}
+
 /*Events table and list*/
 .events ul {
     width: fit-content;
