@@ -35,9 +35,9 @@
     - [ ] Print
 - [x] A mobile and tablet specific navigation that utilizes the hamburger menu design
 - [X] A favicon for all pages
-- [ ] Social Media links in the footer of all pages
+- [x] Social Media links in the footer of all pages
 - [X] HTML5 Semantic elements
-- [ ] At least one image per page, not including any banner/hero images or any images used in the header
+- [x] At least one image per page, not including any banner/hero images or any images used in the header
 ## CSS
 - [x] A primary color, secondary color, accent color, and call to action color
 - [ ] Proper use of active whitespace and passive whitespace
