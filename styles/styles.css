@@ -49,6 +49,10 @@ body, header, nav, main, footer, img, h1, h2, h3, ul, p {
 .submit-button {
     margin: 12px;
 }
+/*footer styling*/
+footer {
+    margin-top:0.5em;
+}
 /*Header styling*/
 header {
     display: flex;
